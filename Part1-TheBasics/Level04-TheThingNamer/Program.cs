@@ -16,3 +16,5 @@ string b = Console.ReadLine();
 string c = "of Doom".ToUpper(); 
 string d = "3000";
 Console.WriteLine($"The {b} {a} {c} {d}!");
+
+// To make this program more readable, we could simply change the variable names.
