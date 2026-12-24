@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Part1-TheBasics/">
     <Project Path="Part1-TheBasics/Level03-HelloWorld/Level03-HelloWorld.csproj" />
+    <Project Path="Part1-TheBasics/Level04-TheThingNamer/Level04-TheThingNamer.csproj" />
   </Folder>
 </Solution>
