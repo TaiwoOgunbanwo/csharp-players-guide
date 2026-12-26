@@ -1,6 +1,12 @@
 <Solution>
+  <Folder Name="/Exercism/" />
+  <Folder Name="/Exercism/csharp/" />
+  <Folder Name="/Exercism/csharp/lucians-luscious-lasagna/">
+    <Project Path="Exercism/csharp/lucians-luscious-lasagna/LuciansLusciousLasagna.csproj" />
+  </Folder>
   <Folder Name="/Part1-TheBasics/">
     <Project Path="Part1-TheBasics/Level03-HelloWorld/Level03-HelloWorld.csproj" />
     <Project Path="Part1-TheBasics/Level04-TheThingNamer/Level04-TheThingNamer.csproj" />
+    <Project Path="Part1-TheBasics/Level05-Variables/Level05-Variables.csproj" />
   </Folder>
 </Solution>
