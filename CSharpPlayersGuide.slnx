@@ -1,6 +1,9 @@
 <Solution>
   <Folder Name="/Exercism/" />
   <Folder Name="/Exercism/csharp/" />
+  <Folder Name="/Exercism/csharp/annalyns-infiltration/">
+    <Project Path="Exercism/csharp/annalyns-infiltration/AnnalynsInfiltration.csproj" />
+  </Folder>
   <Folder Name="/Exercism/csharp/lucians-luscious-lasagna/">
     <Project Path="Exercism/csharp/lucians-luscious-lasagna/LuciansLusciousLasagna.csproj" />
   </Folder>
