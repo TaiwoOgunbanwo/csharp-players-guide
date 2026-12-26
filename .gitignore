@@ -425,3 +425,8 @@ FodyWeavers.xsd
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
 .idea/
+
+# Exercism local metadata & hint boilerplate
+Exercism/**/.exercism/
+Exercism/**/HELP.md
+Exercism/**/HINTS.md

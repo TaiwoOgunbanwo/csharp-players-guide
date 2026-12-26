@@ -4,19 +4,19 @@ class Lasagna
     {
         return 40;
     }
-    public int RemainingMinutesInOven(int x)
+    public int RemainingMinutesInOven(int numberOfMinutes)
     {
-        int minutesRemain = ExpectedMinutesInOven() - x;
+        int minutesRemain = ExpectedMinutesInOven() - numberOfMinutes;
         return minutesRemain;
     }
-    public int PreparationTimeInMinutes(int y)
+    public int PreparationTimeInMinutes(int numberOfLayers)
     {
-        var prepTime = y * 2;
+        var prepTime = numberOfLayers * 2;
         return prepTime;
     }
-    public int ElapsedTimeInMinutes(int z, int v)
+    public int ElapsedTimeInMinutes(int numLayers, int duration)
     {
-        var elapsedTime = PreparationTimeInMinutes(z) + v;
+        var elapsedTime = PreparationTimeInMinutes(numLayers) + duration;
         return elapsedTime;
     }
 }
